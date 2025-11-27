@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "module": "ES2020",
+    "lib": ["ES2017", "DOM"],
+    "outDir": "./dist",
+    "strict": true
+  },
+  "include": ["main.ts"]
+}

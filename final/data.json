@@ -1,0 +1,26 @@
+{
+  "deckTitle": "Angielski: podstawowe czasowniki",
+  "cards": [
+    { "id": 1, "front": "to go", "back": "iść, jechać", "tag": "czasowniki" },
+    { "id": 2, "front": "to make", "back": "robić, tworzyć", "tag": "czasowniki" },
+    { "id": 3, "front": "to be", "back": "być", "tag": "czasowniki" },
+    { "id": 4, "front": "to have", "back": "mieć", "tag": "czasowniki" },
+    { "id": 5, "front": "to do", "back": "robić (wykonywać)", "tag": "czasowniki" },
+    { "id": 6, "front": "to say", "back": "mówić (powiedzieć)", "tag": "czasowniki" },
+    { "id": 7, "front": "to get", "back": "dostać, otrzymać", "tag": "czasowniki" },
+    { "id": 8, "front": "to know", "back": "wiedzieć, znać", "tag": "czasowniki" },
+    { "id": 9, "front": "to think", "back": "myśleć", "tag": "czasowniki" },
+    { "id": 10, "front": "to take", "back": "brać", "tag": "czasowniki" },
+    { "id": 11, "front": "to come", "back": "przyjść, przyjechać", "tag": "czasowniki" },
+    { "id": 12, "front": "to see", "back": "widzieć", "tag": "czasowniki" },
+    { "id": 13, "front": "to want", "back": "chcieć", "tag": "czasowniki" },
+    { "id": 14, "front": "to use", "back": "używać", "tag": "czasowniki" },
+    { "id": 15, "front": "to find", "back": "znaleźć", "tag": "czasowniki" },
+    { "id": 16, "front": "to give", "back": "dać", "tag": "czasowniki" },
+    { "id": 17, "front": "to work", "back": "pracować", "tag": "czasowniki" },
+    { "id": 18, "front": "to call", "back": "dzwonić, nazywać", "tag": "czasowniki" },
+    { "id": 19, "front": "to feel", "back": "czuć", "tag": "czasowniki" },
+    { "id": 20, "front": "to try", "back": "próbować", "tag": "czasowniki" }
+  ],
+  "session": { "shuffle": true, "showTimer": true }
+}

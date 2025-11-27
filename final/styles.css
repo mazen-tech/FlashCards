@@ -1,0 +1,195 @@
+:root {
+  --bg: #fafafa;
+  --fg: #222;
+  --muted: #666;
+  --primary: #2563eb;
+  --border: #ddd;
+  --card-bg: #fff;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+
+header {
+  position: sticky;
+  top: 0;
+  background: linear-gradient(90deg, #2563eb, #1e40af);
+  color: white;
+  border-bottom: none;
+  padding: 20px 24px;
+  z-index: 10;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+header strong {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+header .badge {
+  background: rgba(255,255,255,0.2);
+  border: none;
+  color: #f1f5f9;
+  font-weight: 500;
+}
+
+.container { max-width: 760px; margin: 0 auto; padding: 16px; }
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  margin: 20px 0;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+}
+
+.card .mono {
+  font-size: 26px;
+  font-weight: 700;
+  color: #111827;
+  text-align: center;
+}
+
+.card .back {
+  font-size: 22px;
+  color: #374151;
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px dashed #d1d5db;
+}
+
+
+h1, h2, h3 { margin: 8px 0; }
+p { margin: 8px 0; color: var(--muted); }
+
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.space { height: 8px; }
+
+button {
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+button.primary {
+  background: #2563eb;
+  color: white;
+}
+button.secondary {
+  background: #f3f4f6;
+  color: #1e293b;
+}
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.badge { display: inline-block; padding: 2px 8px; border: 1px solid var(--border); border-radius: 999px; font-size: 12px; color: var(--muted); }
+
+.stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.stat { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px; text-align: center; }
+
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+footer { text-align: center; color: var(--muted); padding: 12px; }
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  background: linear-gradient(90deg, #2563eb, #1e40af); /* same as header */
+}
+/* Flashcard hover effect */
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  margin: 20px 0;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+/* Front and back text styling */
+.card .mono {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1e293b;
+}
+.card .back {
+  font-size: 20px;
+  color: #334155;
+  background: #f8fafc;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+/* Buttons with hover animation */
+button {
+  font-size: 15px;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+button:hover:not(:disabled) {
+  transform: scale(1.05);
+}
+button.primary {
+  background: #2563eb;
+  color: white;
+}
+button.secondary {
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+/* Stats panel glass effect */
+.stat {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+.stat div:first-child {
+  font-size: 14px;
+  color: #6b7280;
+}
+.stat div:last-child {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+
+/* Difficult cards list */
+ul {
+  list-style: none;
+  padding: 0;
+}
+ul li::before {
+  content: "⚡";
+  margin-right: 8px;
+  color: #ef4444;
+}
+.social-links {
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.social-links a {
+  color: #f1f5f9; /* light text to match header */
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.social-links a:hover {
+  color: #93c5fd; /* lighter blue on hover */
+}
